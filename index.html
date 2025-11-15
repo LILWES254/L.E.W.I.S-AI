@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat with L.E.W.I.S.</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.sh/@google/genai@^0.7.0"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">
+      <div class="header-content">
+        <h1>L.E.W.I.S.</h1>
+        <p>Your friendly AI assistant</p>
+      </div>
+      <button type="button" id="clear-chat-button" aria-label="Clear chat history">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+          <path fill-rule="evenodd" d="M16.5 4.478v.227a48.816 48.816 0 013.878.512.75.75 0 11-.256 1.478l-.209-.035-1.005 13.006a.75.75 0 01-.75.75H5.634a.75.75 0 01-.75-.75L3.879 6.66l-.209.035a.75.75 0 01-.256-1.478A48.567 48.567 0 017.5 4.705v-.227c0-1.564 1.213-2.9 2.816-2.9h1.368c1.603 0 2.816 1.336 2.816 2.9zM12 1.25a1.25 1.25 0 011.25 1.25V4h-2.5V2.5A1.25 1.25 0 0112 1.25zM11.25 6h1.5v12h-1.5V6zm-3 0h1.5v12h-1.5V6zm6 0h1.5v12h-1.5V6z" clip-rule="evenodd" />
+        </svg>
+      </button>
+    </header>
+    <main id="chat-history" class="chat-history" aria-live="polite"></main>
+    <footer class="chat-footer">
+      <form id="chat-form" class="chat-form">
+        <input type="text" id="chat-input" placeholder="Ask L.E.W.I.S. anything..." autocomplete="off" required>
+        <button type="button" id="mic-button" aria-label="Use microphone">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3zm7 9v2a7 7 0 0 1-14 0v-2H3v2a8 8 0 0 0 7 7.93V22h2v-2.07A8 8 0 0 0 21 12v-2h-2z"></path>
+          </svg>
+        </button>
+        <button type="submit" aria-label="Send message">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24" height="24">
+            <path d="M3.478 2.405a.75.75 0 00-.926.94l2.432 7.905H13.5a.75.75 0 010 1.5H4.984l-2.432 7.905a.75.75 0 00.926.94 60.519 60.519 0 0018.445-8.986.75.75 0 000-1.218A60.517 60.517 0 003.478 2.405z" />
+          </svg>
+        </button>
+      </form>
+    </footer>
+  </div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
